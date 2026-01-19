@@ -1,0 +1,6 @@
+# Dependencies and Environment Variables
+/node_modules
+.env
+
+# QR Code
+website-qr.svg
